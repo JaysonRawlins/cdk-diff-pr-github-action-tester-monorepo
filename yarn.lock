@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@aws-cdk/asset-awscli-v1@2.2.297":
-  version "2.2.297"
-  resolved "https://registry.yarnpkg.com/@aws-cdk/asset-awscli-v1/-/asset-awscli-v1-2.2.297.tgz#546e56b0a6b6bf29bc7680b4d19d3afa9af6047b"
-  integrity sha512-8Fqkqn0ddOQoZHg3nTzwJ+ZZn9sogXy6G9JQO8lH3nbU8ZNSPXwfL+1yXFjwnchuL8AOfU5qrWaLl4JYcN40ZA==
+"@aws-cdk/asset-awscli-v1@2.2.298":
+  version "2.2.298"
+  resolved "https://registry.yarnpkg.com/@aws-cdk/asset-awscli-v1/-/asset-awscli-v1-2.2.298.tgz#1d4ebb82230fa1e0d87a9cbd892f94969b9c3214"
+  integrity sha512-RdZtjdGvEU2LXxjtXWKpWgaacFELzUzr/dLv+a7CdlfVqEtieDPDJi29XhxRlNkLk0pKt3N23dBFLE1ELZkbLA==
 
 "@aws-cdk/asset-node-proxy-agent-v6@^2.1.3":
   version "2.1.3"
@@ -21,7 +21,7 @@
     jsonschema "^1.5.0"
     semver "^7.8.5"
 
-"@aws-cdk/cloud-assembly-schema@^55.6.0":
+"@aws-cdk/cloud-assembly-schema@^55.7.0":
   version "55.7.0"
   resolved "https://registry.yarnpkg.com/@aws-cdk/cloud-assembly-schema/-/cloud-assembly-schema-55.7.0.tgz#332ffc3ab935f9b094fca463d39cbf9ac410d8c0"
   integrity sha512-sgGkFDggs9mKQgUrpnMgCDq/suZ6mVpT1925rpemR1M8wempVtVtbT6WeEWsS15jZoxKY9a9xqSQbyG+BdT5aA==
@@ -278,7 +278,7 @@
     fast-xml-parser "5.7.3"
     tslib "^2.6.2"
 
-"@aws/cloudformation-validate@~1.17.0":
+"@aws/cloudformation-validate@~1.17.1":
   version "1.17.1"
   resolved "https://registry.yarnpkg.com/@aws/cloudformation-validate/-/cloudformation-validate-1.17.1.tgz#d7e27705e2131626651967d27291bad88a203f6e"
   integrity sha512-Rf3ISGZYfXq1c0fOSYYt33UvF5lSmphnl8JpCvlFMyAa5qc7GECXc8kPq1HL5+62leUQWMIiWceYjkuQhhJmZw==
@@ -836,10 +836,10 @@
     wrap-ansi "^8.1.0"
     wrap-ansi-cjs "npm:wrap-ansi@^7.0.0"
 
-"@isaacs/nonrecursive-glob-match@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz#b1d69b8938aab4c292f7fde628c47dc1dbd737ef"
-  integrity sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==
+"@isaacs/nonrecursive-glob-match@^1.1.10":
+  version "1.1.10"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.10.tgz#b3087b177b0e6530bdfc550cd26a56e1ed18d338"
+  integrity sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==
 
 "@istanbuljs/load-nyc-config@^1.0.0":
   version "1.1.0"
@@ -1999,22 +1999,22 @@ available-typed-arrays@^1.0.7:
     possible-typed-array-names "^1.0.0"
 
 aws-cdk-lib@^2.189.1:
-  version "2.278.0"
-  resolved "https://registry.yarnpkg.com/aws-cdk-lib/-/aws-cdk-lib-2.278.0.tgz#0c8e458ac76468cc2336a7b56b00b1bae5aa15f1"
-  integrity sha512-E5OfaAeWGpZk9TWUodhsNLLCPzM8ObydK5BewEgfOGwYt6UA+8po/+SyLLuFr4DoSjw17vMZg9eCNP6nlymNJg==
+  version "2.279.0"
+  resolved "https://registry.yarnpkg.com/aws-cdk-lib/-/aws-cdk-lib-2.279.0.tgz#6352066c2880fe32c38b61b566a71bd9628b1ca9"
+  integrity sha512-beYzen9rzw7GAtLypYJAC3jEGlH9jLtI0bx/dHt2EP74nZhvd3dJGSsUGSfxYRPzMo1ZngxMQKQEd/7/opUDNg==
   dependencies:
-    "@aws-cdk/asset-awscli-v1" "2.2.297"
+    "@aws-cdk/asset-awscli-v1" "2.2.298"
     "@aws-cdk/asset-node-proxy-agent-v6" "^2.1.3"
     "@aws-cdk/cloud-assembly-api" "^2.5.0"
-    "@aws-cdk/cloud-assembly-schema" "^55.6.0"
-    "@aws/cloudformation-validate" "~1.17.0"
+    "@aws-cdk/cloud-assembly-schema" "^55.7.0"
+    "@aws/cloudformation-validate" "~1.17.1"
     "@balena/dockerignore" "^1.0.2"
     case "1.6.3"
     fs-extra "^11.4.1"
     ignore "^5.3.2"
     jsonschema "^1.5.0"
     mime-types "^2.1.35"
-    minimatch "^11.0.9"
+    minimatch "^11.0.12"
     punycode "^2.3.1"
     semver "^7.8.6"
     yaml "1.10.3"
@@ -2119,17 +2119,17 @@ brace-expansion@^2.0.2:
   dependencies:
     balanced-match "^1.0.0"
 
-brace-expansion@^5.0.12:
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.0.tgz#719c6a5c65fc0dee849b69ff25b4c023458537e2"
-  integrity sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==
-  dependencies:
-    balanced-match "^4.0.2"
-
 brace-expansion@^5.0.8:
   version "5.0.12"
   resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.0.12.tgz#995fbb4750a77c4d16a7dc942ff2ca6ef8e675ec"
   integrity sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==
+  dependencies:
+    balanced-match "^4.0.2"
+
+brace-expansion@^5.1.6:
+  version "5.1.6"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.6.tgz#a02ee8a59184a210f9af961ee23db89191a1e107"
+  integrity sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==
   dependencies:
     balanced-match "^4.0.2"
 
@@ -4183,13 +4183,13 @@ minimatch@^10.2.2:
   dependencies:
     brace-expansion "^5.0.8"
 
-minimatch@^11.0.1, minimatch@^11.0.9:
-  version "11.0.10"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.10.tgz#082ab490cc2f93849ecd04eed8175060fdd7c5c8"
-  integrity sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==
+minimatch@^11.0.1, minimatch@^11.0.12:
+  version "11.0.22"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.22.tgz#eef35019c2e2b3b780b7086ff562538de56e56d0"
+  integrity sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==
   dependencies:
-    "@isaacs/nonrecursive-glob-match" "^1.1.0"
-    brace-expansion "^5.0.12"
+    "@isaacs/nonrecursive-glob-match" "^1.1.10"
+    brace-expansion "^5.1.6"
 
 minimatch@^3.1.2, minimatch@^3.1.5:
   version "3.1.5"
